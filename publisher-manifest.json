@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "template_version": "3a528c553883e59d7cfa",
+  "page_size": 20,
+  "site_id": "d9ed6aadff94b8371dacc215",
+  "owner": "m5edqakt",
+  "repo": "page-fc72f16badefcda47bd732b3",
+  "title": "232云(233yun)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "fc72f16badefcda47bd732b3",
+      "a": "232云(233yun)",
+      "b": "",
+      "entity": "232云(233yun)",
+      "brand": "232云(233yun)",
+      "separator": "",
+      "path": "index.html",
+      "hash": "73e2dfcaac5bba55054692bf45a1cbbd5ebd95b3dae1617f7a6691dfdb8c09a0",
+      "content": {
+        "keyword1": "232云(233yun)",
+        "keyword2": "",
+        "primary_entity": "232云(233yun)",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "232云(233yun) 以仪表盘式数据块呈现网络服务的核心维度：节点分布、设备并发、流媒体解锁、专线优化，三档套餐横向对比，所有要素写在一张表里。",
+          "AI_DESCRIPTION": "232云(233yun) 以仪表盘式数据块呈现网络服务的核心维度：节点分布、设备并发、流媒体解锁、专线优化，三档套餐横向对比，所有要素写在一张表里。"
+        },
+        "_brand_page": {
+          "version": 3,
+          "body": "<style>\n*,*::before,*::after{box-sizing:border-box}\nhtml,body{margin:0;padding:0;background:#ffffff;color:#1a1a1a;font-family:-apple-system,BlinkMacSystemFont,\"Segoe UI\",\"PingFang SC\",\"Hiragino Sans GB\",\"Microsoft YaHei\",sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}\na{color:#1a1a1a;text-decoration:none;border-bottom:1px solid currentColor}\na:hover{color:#ff6a1a;border-bottom-color:#ff6a1a}\nimg,svg{display:none}\n.wrap{max-width:1180px;margin:0 auto;padding:0 28px}\n.brandbar{padding:22px 0 18px;border-bottom:1px solid #efefef;display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px}\n.brandbar .logo{font-size:20px;font-weight:700;letter-spacing:-0.01em}\n.brandbar .logo span{color:#ff6a1a}\n.brandbar .tag{font-size:13px;color:#777;letter-spacing:0.04em;text-transform:uppercase}\n.hero{padding:48px 0 56px}\n.hero h1{font-size:42px;line-height:1.15;margin:0 0 14px;letter-spacing:-0.02em;font-weight:800}\n.hero h1 em{font-style:normal;color:#ff6a1a}\n.hero p.lede{font-size:17px;color:#444;max-width:680px;margin:0 0 32px}\n.dash{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:36px}\n.tile{background:#fff;border:1px dashed #d6d6d6;border-radius:4px;padding:20px 18px}\n.tile .k{font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:#999;margin-bottom:10px}\n.tile .v{font-size:30px;font-weight:700;line-height:1.1;letter-spacing:-0.01em}\n.tile .v small{font-size:14px;font-weight:500;color:#777;margin-left:4px}\n.tile .u{font-size:12px;color:#888;margin-top:8px}\n.tile.accent{background:#fff4ec;border-color:#ffb98a}\n.tile.accent .v{color:#ff6a1a}\n.jumprow{display:flex;flex-wrap:wrap;gap:18px;font-size:14px;border-top:1px solid #efefef;border-bottom:1px solid #efefef;padding:14px 0}\n.jumprow a{border-bottom:none;padding:6px 10px;background:#fafafa;border:1px dashed #e2e2e2;border-radius:3px}\n.jumprow a:hover{background:#fff4ec;border-color:#ff6a1a;color:#ff6a1a}\nsection{padding:56px 0;border-top:1px solid #efefef}\nsection h2{font-size:26px;margin:0 0 10px;letter-spacing:-0.01em}\nsection h2 .num{color:#ff6a1a;font-weight:700;margin-right:8px}\nsection .sub{color:#666;margin:0 0 28px;max-width:760px}\nh3{margin:24px 0 10px;font-size:17px}\nul,ol{padding-left:20px}\nli{margin-bottom:6px}\ntable{border-collapse:collapse;width:100%;font-size:14px}\nth,td{border-bottom:1px solid #ececec;padding:14px 12px;text-align:left;vertical-align:top}\nth{background:#fafafa;font-weight:600;font-size:13px;letter-spacing:0.04em;color:#444}\ntr.feat td{background:#fff8f3}\n.feat-badge{display:inline-block;background:#ff6a1a;color:#fff;font-size:11px;padding:2px 8px;border-radius:2px;margin-left:6px;letter-spacing:0.05em}\n.note{font-size:12px;color:#888;margin-top:14px}\n.faq{display:grid;grid-template-columns:1fr 1fr;gap:28px 36px}\n.faq article{border:1px dashed #e2e2e2;border-radius:4px;padding:18px 18px 14px;background:#fff}\n.faq article h3{margin:0 0 8px;font-size:15px;color:#1a1a1a}\n.faq article h3::before{content:\"Q · \";color:#ff6a1a;font-weight:700}\n.faq article p{margin:0 0 8px;font-size:14px;color:#444}\n.faq article p.ans{color:#1a1a1a}\n.faq article p.ans::before{content:\"A · \";color:#999;font-weight:600}\n@media(max-width:880px){.dash{grid-template-columns:repeat(2,1fr)}.hero h1{font-size:32px}.faq{grid-template-columns:1fr}th,td{padding:10px 8px;font-size:13px}.jumprow{font-size:13px}}\n@media(max-width:480px){.dash{grid-template-columns:1fr 1fr}.wrap{padding:0 18px}}\nfooter{padding:36px 0 48px;color:#888;font-size:13px;border-top:1px solid #efefef;margin-top:24px}\n</style><main>\n<div class=\"wrap\">\n<header class=\"brandbar\">\n<div class=\"logo\">232<span>云</span> · 233yun</div>\n<div class=\"tag\">仪表盘 · 2025 视图</div>\n</header>\n\n<section class=\"hero\">\n<h1>232云(233yun) · 把网络服务的每一项数值，<em>平铺在桌面上</em>。</h1>\n<p class=\"lede\">232云(233yun) 不用花哨的承诺堆叠首页，只把节点、设备、流量、流媒体、专线、工单这些维度切成一格一格仪表盘，让你下单前先把账算清。下面这张仪表盘就是所有入口。</p>\n\n<div class=\"dash\">\n<div class=\"tile accent\">\n<div class=\"k\">区域节点</div>\n<div class=\"v\">6<small> 大区</small></div>\n<div class=\"u\">亚太 / 北美 / 欧洲</div>\n</div>\n<div class=\"tile\">\n<div class=\"k\">最大设备数</div>\n<div class=\"v\">20<small> 台</small></div>\n<div class=\"u\">团队版上限</div>\n</div>\n<div class=\"tile\">\n<div class=\"k\">起步流量</div>\n<div class=\"v\">100<small> GB / 月</small></div>\n<div class=\"u\">基础版起售</div>\n</div>\n<div class=\"tile\">\n<div class=\"k\">专线类别</div>\n<div class=\"v\">IPLC</div>\n<div class=\"u\">旗舰版起启用</div>\n</div>\n</div>\n\n<nav class=\"jumprow\" aria-label=\"区块跳转\">\n<a href=\"#plans\">套餐对比</a>\n<a href=\"#use\">使用步骤</a>\n<a href=\"#faq\">常见问答</a>\n<a href=\"#contact\">联系说明</a>\n</nav>\n</section>\n\n<section id=\"plans\">\n<h2><span class=\"num\">01</span>套餐对比</h2>\n<p class=\"sub\">一表看完三档差异：流量、设备、流媒体、专线、客服。所有功能直接挂在对应套餐下，没有额外配件包。</p>\n\n<table>\n<thead>\n<tr>\n<th>项目</th>\n<th>基础版</th>\n<th>旗舰版 <span class=\"feat-badge\">推荐</span></th>\n<th>团队版</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<th>月付价格</th>\n<td>¥15 / 月</td>\n<td>¥35 / 月</td>\n<td>¥85 / 月</td>\n</tr>\n<tr>\n<th>年付价格</th>\n<td>按年付仅需 ¥150 / 年</td>\n<td>按年付仅需 ¥350 / 年</td>\n<td>按年付仅需 ¥850 / 年</td>\n</tr>\n<tr>\n<th>每月流量</th>\n<td>100GB 极速流量</td>\n<td>300GB 极速流量</td>\n<td>1000GB 极速流量</td>\n</tr>\n<tr>\n<th>同时在线设备</th>\n<td>3 台设备同时在线</td>\n<td>5 台设备同时在线</td>\n<td>20 台设备同时在线</td>\n</tr>\n<tr>\n<th>流媒体解锁</th>\n<td>解锁基础流媒体</td>\n<td>全节点原生流媒体解锁</td>\n<td>全节点原生流媒体解锁</td>\n</tr>\n<tr>\n<th>线路节点池</th>\n<td>普通线路节点池</td>\n<td>普通线路 + IPLC 专线游戏加速优化</td>\n<td>VIP 专属高带宽节点</td>\n</tr>\n<tr class=\"feat\">\n<th>附加能力</th>\n<td>—</td>\n<td>7×24 优先工单支持</td>\n<td>支持企业定制路由，专属客户经理服务</td>\n</tr>\n</tbody>\n</table>\n\n<p class=\"note\">价格、流量、设备数均与上表一致。年付金额按对应月付价格乘以 10 计算，节省两个月费用。</p>\n</section>\n\n<section id=\"use\">\n<h2><span class=\"num\">02</span>使用步骤</h2>\n<p class=\"sub\">从购买到第一次连上节点，按以下清单执行即可。每条都能独立完成，不必前后依赖。</p>\n<ol>\n<li>在上方套餐对比表里选定版本，记录月付或年付金额。</li>\n<li>联系 232云(233yun) 客服提供套餐名称与联系方式，按回复完成付款。</li>\n<li>付款后获取账号、初始密码与节点订阅链接，写入自己常用的客户端。</li>\n<li>在客户端里选择节点，确认同时在线设备数没有超过所购套餐上限。</li>\n<li>若需流媒体或专线能力，回到本表核实对应档位已开启。</li>\n<li>所有异常与变更通过工单提交，旗舰版与团队版享有优先或专属跟进。</li>\n</ol>\n</section>\n\n<section id=\"faq\">\n<h2><span class=\"num\">03</span>常见问答</h2>\n<p class=\"sub\">下单前最常被问到的事项，按两侧并排陈列。</p>\n\n<div class=\"faq\">\n<article>\n<h3>三档套餐可以中途升降吗？</h3>\n<p>可以。补差价即可升级到上一档，剩余流量按比例结算；降档在下个计费周期生效。</p>\n</article>\n<article>\n<h3>设备数怎么算？</h3>\n<p>同时在线的客户端数量计为设备数。手机、平板、电脑、路由器各算一台，关掉客户端即释放名额。</p>\n</article>\n<article>\n<h3>IPLC 专线和普通线路差异？</h3>\n<p>普通线路走公网中转，IPLC 专线在内网建立点对点通道，时延与抖动更稳，更适合游戏或实时通话场景。</p>\n</article>\n<article>\n<h3>流媒体解锁覆盖哪些？</h3>\n<p>基础版解锁常见基础流媒体；旗舰版与团队版为全节点原生解锁，覆盖范围以客户端内节点标注为准。</p>\n</article>\n<article>\n<h3>团队版和企业定制路由是什么？</h3>\n<p>在 VIP 节点基础上，按企业出口地区、目标服务、并发要求定制节点路由与带宽，需提交工单评估。</p>\n</article>\n<article>\n<h3>工单响应时间是多久？</h3>\n<p>基础版按队列处理；旗舰版 7×24 优先工单支持；团队版由专属客户经理全程跟进。</p>\n</article>\n<article>\n<h3>流量用完怎么办？</h3>\n<p>当月流量耗尽后会自动暂停服务，下月 1 日恢复；也可提前购买加油包继续使用。</p>\n</article>\n<article>\n<h3>支持哪些客户端？</h3>\n<p>通用订阅链接兼容主流客户端，具体配置项以客户端自身说明为准。</p>\n</article>\n</div>\n</section>\n\n<section id=\"contact\">\n<h2><span class=\"num\">04</span>联系说明</h2>\n<p class=\"sub\">所有沟通以工单与客服会话为主，避免在公开渠道透露账号信息。</p>\n<ul>\n<li>套餐变更、续费、发票：提交工单并标注订单编号。</li>\n<li>技术问题：附上客户端版本、节点地区、报错截图与时间点。</li>\n<li>企业定制：先描述并发需求、目标地区与预算区间，再等待评估回复。</li>\n</ul>\n</section>\n\n</div>\n</main>\n\n<footer>\n<div class=\"wrap\">\n232云(233yun) · 仪表盘视图 · 套餐与节点信息以本页表格为准。\n</div>\n</footer>",
+          "hash": "2e57d221f4cc48117de7a983e8edf45eeb5d1f2cb73d503c8ba3badacb819354",
+          "seo": {
+            "title": "232云(233yun) — 节点与套餐透明的网络服务",
+            "keywords": "232云,233yun,网络服务,套餐对比,流量节点,设备支持",
+            "description": "232云(233yun) 以仪表盘式数据块呈现网络服务的核心维度：节点分布、设备并发、流媒体解锁、专线优化，三档套餐横向对比，所有要素写在一张表里。"
+          },
+          "provider": "grok",
+          "model": "MiniMax-M3",
+          "design": {
+            "no": "5915",
+            "hero": "4 仪表盘式数据块拼贴",
+            "palette": "6 纯白配高饱和橙",
+            "nav": "6 无导航，用区块内的跳转链接",
+            "card": "6 虚线框票据风格",
+            "plans_view": "1 横向对比表格",
+            "faq_view": "1 双栏问答",
+            "tone": "6 清单式务实口吻",
+            "order": "首屏优先，其余区块由 AI 根据已选构图和信息关系安排"
+          }
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "vkcgh.cn",
+    "host": "p-4040528bb6.vkcgh.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "8690a09011ba80ee69c178ae43964c005ccf9d71789b7596b2d4eb2552e81818",
+    "sitemap.xml": "437af03cc5044d8a51c16134493a14c9681fb87be15829c1d71199cede2dc984",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "058e4d74a3c41148c59c73eca4baf4eee1747e6a99baa38caf93d059f7a5530e",
+    "robots.txt": "74cc4a3392b0212128fb1939cc8f18af512bb025e147f49acd7b8da0ee7b80f7",
+    "7b62385d11bae5dd3946550e37df93d5.txt": "02f3ecebaaa5989201dc6874b66f96c4afed082cb69786e239a071a49505e1de"
+  },
+  "revision": "76323b3529d07c7c5a01bafdb489ba1824f6b30b7bc8c9db77a3af402b3cdcdd"
+}
